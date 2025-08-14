@@ -18,7 +18,7 @@ let novoH1 = document.createElement("h1")
 novoH1.textContent = "Minha Atividade DOM"
 
 // 6. Adicione o h1 ao body
-body.appendChild( novoH1)
+body.appendChild(novoH1)
 // ==================================================
 // ==> MODIFICAR ESTILOS <==
 // 7. Mude a cor de fundo do body para "lightblue"
@@ -33,6 +33,7 @@ for (let p of paragrafos) {
 // ==> MANIPULAR ATRIBUTOS <==
 // 9. Adicione uma classe "destaque" ao elemento com id "meuId"
 elementoPorId.
-
+document.getElementById("meu id").classlist("destaque")
 // 10. Adicione um atributo "title" com valor "Elemento destacado" ao mesmo elemento
 elementoPorId.
+document.getElementById("meu id").setAtribute('title', 'Elemento destacado') 
